@@ -6,7 +6,7 @@
 Датчик CCS811 (I2C): эквивалентный CO₂ (eCO2) и TVOC. Публикует на ресурсную шину
 `core_state` только доступность и значения; веб-страница и терминал — только просмотр.
 
-- **Репозиторий:** https://github.com/Arcanum753/CCS811
+- **Репозиторий:** https://github.com/Arcanum753/module_ccs811
 - **Папка:** `src/module_ccs811/`
 - **Флаг активации:** `MODULE_CCS811` (генерируется в `src/modules_defines.h` из `src_filter`)
 - **Registry:** `object=module_ccs811`, `define=MODULE_CCS811`, `namespace=ccs811`,
