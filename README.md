@@ -1,7 +1,7 @@
 # module_ccs811
 
 Модуль датчика качества воздуха CCS811 для прошивки
-[avr-fota](https://github.com/Arcanum753/avr-fota).
+[EspModular-Core](https://github.com/Arcanum753/EspModular-Core).
 
 ## Description
 
